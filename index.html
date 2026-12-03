@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hearth &amp; Home – Online Store</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a href="#top" class="logo">Hearth &amp; Home</a>
+    <form class="search" role="search" action="#" method="get">
+      <label for="q" hidden>Search products</label>
+      <input type="search" id="q" name="q" placeholder="Search for candles, mugs…">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#products">Shop</a>
+      <a href="#detail">Featured</a>
+      <a href="#contact">Contact</a>
+      <a href="#cart" class="cart">Cart<span>2</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Make every room feel like home</h1>
+    <p>Handcrafted décor, ceramics and candles – thoughtfully made and delivered to your door.</p>
+  </section>
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol style="list-style:none;margin:0;padding:0">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#products">Shop</a></li>
+      <li aria-current="page">All Products</li>
+    </ol>
+  </nav>
+
+  <div class="layout" id="products">
+    <aside class="filters" aria-label="Product filters">
+      <h2>Filters</h2>
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Category</legend>
+          <label><input type="checkbox" name="cat" value="candles" checked> Candles</label>
+          <label><input type="checkbox" name="cat" value="ceramics"> Ceramics</label>
+          <label><input type="checkbox" name="cat" value="textiles"> Textiles</label>
+          <label><input type="checkbox" name="cat" value="decor"> Wall décor</label>
+        </fieldset>
+        <fieldset>
+          <legend>Max price</legend>
+          <label for="price" hidden>Maximum price</label>
+          <input type="range" id="price" name="price" min="10" max="200" value="120">
+          <p style="margin:.3rem 0 0;color:var(--muted);font-size:.85rem">$10 – $200</p>
+        </fieldset>
+        <fieldset>
+          <legend>Rating</legend>
+          <label><input type="radio" name="rating" value="4" checked> 4★ &amp; up</label>
+          <label><input type="radio" name="rating" value="3"> 3★ &amp; up</label>
+          <label><input type="radio" name="rating" value="0"> Any rating</label>
+        </fieldset>
+        <fieldset>
+          <legend><label for="sort">Sort by</label></legend>
+          <select id="sort" name="sort">
+            <option>Featured</option>
+            <option>Price: low to high</option>
+            <option>Price: high to low</option>
+            <option>Newest</option>
+          </select>
+        </fieldset>
+        <button class="btn" type="submit">Apply filters</button>
+        <button class="btn ghost" type="reset">Clear all</button>
+      </form>
+    </aside>
+
+    <section aria-labelledby="list-title">
+      <div class="toolbar">
+        <h2 id="list-title">All Products</h2>
+        <p>Showing 6 of 48 items</p>
+      </div>
+      <ul class="grid">
+        <li class="card">
+          <figure>
+            <img alt="Terracotta scented candle" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23f4d9c6'/%3E%3Crect x='65' y='80' width='70' height='85' rx='8' fill='%23c9622f'/%3E%3Cpath d='M100 40c14 16 10 28 0 34-10-6-14-18 0-34z' fill='%23f0a640'/%3E%3C/svg%3E">
+            <figcaption class="tag">Bestseller</figcaption>
+          </figure>
+          <div class="info">
+            <h3><a href="#detail">Amber Hearth Candle</a></h3>
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p class="price">$28.00</p>
+            <form action="#cart" method="post"><button class="btn" type="submit">Add to cart</button></form>
+          </div>
+        </li>
+        <li class="card">
+          <figure>
+            <img alt="Speckled ceramic mug" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23d6e4dc'/%3E%3Crect x='55' y='65' width='80' height='90' rx='12' fill='%235f8f78'/%3E%3Cpath d='M135 85h18a14 14 0 0 1 0 40h-18' fill='none' stroke='%235f8f78' stroke-width='10'/%3E%3C/svg%3E">
+          </figure>
+          <div class="info">
+            <h3><a href="#detail">Sage Stoneware Mug</a></h3>
+            <span class="stars" aria-label="4 out of 5 stars">★★★★☆</span>
+            <p class="price">$22.00</p>
+            <form action="#cart" method="post"><button class="btn" type="submit">Add to cart</button></form>
+          </div>
+        </li>
+        <li class="card">
+          <figure>
+            <img alt="Woven cotton throw blanket" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ecdcc2'/%3E%3Cg fill='%23b8864b'%3E%3Crect x='30' y='50' width='140' height='20'/%3E%3Crect x='30' y='90' width='140' height='20'/%3E%3Crect x='30' y='130' width='140' height='20'/%3E%3C/g%3E%3C/svg%3E">
+            <figcaption class="tag">Sale</figcaption>
+          </figure>
+          <div class="info">
+            <h3><a href="#detail">Honey Woven Throw</a></h3>
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p class="price">$64.00 <del>$80.00</del></p>
+            <form action="#cart" method="post"><button class="btn" type="submit">Add to cart</button></form>
+          </div>
+        </li>
+        <li class="card">
+          <figure>
+            <img alt="Round ceramic vase" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23e3d9ee'/%3E%3Cpath d='M85 45h30v30c32 20 32 90-15 90s-47-70-15-90z' fill='%238a6fb5'/%3E%3C/svg%3E">
+          </figure>
+          <div class="info">
+            <h3><a href="#detail">Lilac Round Vase</a></h3>
+            <span class="stars" aria-label="4 out of 5 stars">★★★★☆</span>
+            <p class="price">$46.00</p>
+            <form action="#cart" method="post"><button class="btn" type="submit">Add to cart</button></form>
+          </div>
+        </li>
+        <li class="card">
+          <figure>
+            <img alt="Framed abstract wall art" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23f6e0e0'/%3E%3Crect x='45' y='40' width='110' height='120' fill='%23fff' stroke='%232b2420' stroke-width='6'/%3E%3Ccircle cx='85' cy='90' r='22' fill='%23d9606a'/%3E%3Cpath d='M70 140l35-40 35 40z' fill='%23e8a33d'/%3E%3C/svg%3E">
+            <figcaption class="tag">New</figcaption>
+          </figure>
+          <div class="info">
+            <h3><a href="#detail">Sunset Framed Print</a></h3>
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p class="price">$58.00</p>
+            <form action="#cart" method="post"><button class="btn" type="submit">Add to cart</button></form>
+          </div>
+        </li>
+        <li class="card">
+          <figure>
+            <img alt="Linen cushion cover" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23d9e6f0'/%3E%3Crect x='40' y='50' width='120' height='100' rx='16' fill='%234d7ea8'/%3E%3Cpath d='M60 70h80M60 100h80M60 130h80' stroke='%23fff' stroke-width='3' opacity='.5'/%3E%3C/svg%3E">
+          </figure>
+          <div class="info">
+            <h3><a href="#detail">Ocean Linen Cushion</a></h3>
+            <span class="stars" aria-label="4 out of 5 stars">★★★★☆</span>
+            <p class="price">$32.00</p>
+            <form action="#cart" method="post"><button class="btn" type="submit">Add to cart</button></form>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="detail" id="detail" aria-labelledby="pd-title">
+    <article>
+      <div class="gallery">
+        <ul class="thumbs">
+          <li><img alt="Candle front view" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23f4d9c6'/%3E%3Crect x='65' y='80' width='70' height='85' rx='8' fill='%23c9622f'/%3E%3Cpath d='M100 40c14 16 10 28 0 34-10-6-14-18 0-34z' fill='%23f0a640'/%3E%3C/svg%3E"></li>
+          <li><img alt="Candle lit" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%232b2420'/%3E%3Crect x='65' y='80' width='70' height='85' rx='8' fill='%23c9622f'/%3E%3Cpath d='M100 40c14 16 10 28 0 34-10-6-14-18 0-34z' fill='%23f0a640'/%3E%3C/svg%3E"></li>
+          <li><img alt="Candle gift box" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ecdcc2'/%3E%3Crect x='45' y='70' width='110' height='90' fill='%23b8864b'/%3E%3Cpath d='M100 70v90M45 110h110' stroke='%23fff' stroke-width='6'/%3E%3C/svg%3E"></li>
+        </ul>
+        <img alt="Amber Hearth Candle, large view" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23f4d9c6'/%3E%3Crect x='65' y='80' width='70' height='85' rx='8' fill='%23c9622f'/%3E%3Cpath d='M100 40c14 16 10 28 0 34-10-6-14-18 0-34z' fill='%23f0a640'/%3E%3C/svg%3E">
+      </div>
+
+      <div class="summary">
+        <p class="stars">★★★★★ <a href="#detail" style="color:var(--muted);letter-spacing:0;font-size:.9rem">(128 reviews)</a></p>
+        <h2 id="pd-title">Amber Hearth Candle</h2>
+        <p class="lead">A slow-burning soy wax candle with warm notes of amber, cedar and vanilla. Hand-poured in small batches.</p>
+        <p class="big">$28.00</p>
+
+        <form action="#cart" method="post" id="cart">
+          <fieldset>
+            <legend>Size</legend>
+            <div class="opts">
+              <input type="radio" name="size" id="s1" value="small"><label for="s1">180 g</label>
+              <input type="radio" name="size" id="s2" value="medium" checked><label for="s2">300 g</label>
+              <input type="radio" name="size" id="s3" value="large"><label for="s3">500 g</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Colour</legend>
+            <div class="opts">
+              <input type="radio" name="colour" id="c1" value="terracotta" checked><label for="c1" class="swatch" style="background:#c9622f" aria-label="Terracotta"></label>
+              <input type="radio" name="colour" id="c2" value="sage"><label for="c2" class="swatch" style="background:#5f8f78" aria-label="Sage"></label>
+              <input type="radio" name="colour" id="c3" value="cream"><label for="c3" class="swatch" style="background:#ecdcc2" aria-label="Cream"></label>
+            </div>
+          </fieldset>
+          <div class="row">
+            <label for="qty" hidden>Quantity</label>
+            <input type="number" id="qty" name="qty" min="1" max="10" value="1">
+            <button class="btn" type="submit">Add to cart – $28.00</button>
+          </div>
+          <button class="btn ghost" type="button">♡ Save to wishlist</button>
+        </form>
+
+        <ul class="specs">
+          <li>100% natural soy wax, 55-hour burn time</li>
+          <li>Free shipping on orders over $50</li>
+          <li>30-day easy returns</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="foot">
+    <div>
+      <h3>Join our newsletter</h3>
+      <p style="color:var(--muted);margin:0">Get 10% off your first order and early access to new collections.</p>
+      <form class="news" action="#" method="post">
+        <label for="email" hidden>Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+    <nav aria-label="Shop links">
+      <h3>Shop</h3>
+      <ul>
+        <li><a href="#products">Candles</a></li>
+        <li><a href="#products">Ceramics</a></li>
+        <li><a href="#products">Textiles</a></li>
+        <li><a href="#products">Wall décor</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Support links">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#contact">Shipping &amp; returns</a></li>
+        <li><a href="#contact">FAQ</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="copy">© 2026 Hearth &amp; Home. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
